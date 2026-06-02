@@ -3,7 +3,7 @@
 [hagerbahar-profilio]: https://hagerbahar.github.io "Hager Profilio"
 
 
-# Portfolio | [Live @ hagerbahar.github.io]([hagerbahar-profilio])
+# Portfolio | [Live @ hagerbahar.github.io][hagerbahar-profilio]
 
 
 | Desktop | Mobile |
@@ -28,7 +28,7 @@ I decided on core HTML/CSS and Javascript to better focus on foundations and rea
 - Core responsiveness across devices
 - Accessible and semantic HTML built-in
 
-Check it out 👉 [Live @ hagerbahar.github.io]([hagerbahar-profilio])
+Check it out 👉 [Live @ hagerbahar.github.io][hagerbahar-profilio]
 
 ----
 
