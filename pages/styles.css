@@ -2,6 +2,26 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    /* outline: 1px solid red; */
+
+}
+
+
+@media (max-width: 500px) {
+    .social-links {
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+    .social-links-text {
+        font-size: clamp(0.8rem, 2vw, 1.2rem);
+        width: min(30ch, 100%);
+        justify-self: center;
+        align-self: center;
+        align-items: center;
+        align-content: center;
+    }
 }
 
 
@@ -39,7 +59,7 @@ body {
 
 h1 {
     color: var(--primary-color);
-    font-size: clamp(5rem, 2vw, 10rem);
+    font-size: clamp(2rem, 8vw, 5rem);
     line-height: 1.2;
     text-align: center;
     border-radius: 10px;
@@ -48,7 +68,7 @@ h1 {
 h2 {
     color: var(--complement-color);
     text-align: center;
-    font-size: clamp(2rem, 4vw, 5rem);
+    font-size: clamp(1.5rem, 5vw, 3rem);
 }
 
 p {
@@ -103,6 +123,8 @@ section > ul > li a {
 }
 
 section, footer {
+    width: 100%;
+    max-width: 100%;
     padding: 30px;
     margin: 20px 20px;
     border-radius: 10px;
@@ -112,6 +134,11 @@ section, footer {
     transition: 
         background-color 0.8s cubic-bezier(0.4, 0, 0.2, 1),
         transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    
+    @media (max-width: 768px) {
+        margin: 10px 0;
+        padding: 15px;
+    }
 }
 
 .row-layout {
@@ -135,10 +162,10 @@ section, footer {
     padding: 5px;
     margin: 20px 10px;
     flex-direction: column;
-    /* align-items: center; */
-    /* justify-content: center; */
-    /* justify-items: center; */
-    /* align-content: center;  */
+    align-items: center;
+    justify-content: center;
+    justify-items: center;
+    align-content: center; 
     gap: 5px;
 }
 
@@ -182,6 +209,7 @@ img.header-img {
     display: flex;
     flex-wrap: nowrap;
     justify-content: center;
+    width: 100%;
     gap: 20px;
 }
 
@@ -195,7 +223,7 @@ img.header-img {
     align-self: center;
     align-items: center;
     align-content: center;
-    min-width: 200px;
+    width: 100%;
     padding: 10px;
 }
 
